@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Максименко Іван Сергійович">
+<meta name="description" content="Конфігуратор замовлення послуг цифрової студії VIBEBOX.">
+<title>Замовлення — VIBEBOX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="VIBEBOX — на головну"><span>VIBE</span>BOX</a>
+    <nav class="links" aria-label="Основна навігація">
+      <a href="index.html" aria-current="page">Головна</a>
+      <a href="#services">Послуги</a>
+      <a href="#plans">Тарифи</a>
+      <a class="btn" href="#order-form">Замовити</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Бічна нумерована навігація по розділах -->
+<nav class="rail" aria-label="Розділи сторінки">
+  <a href="#top" data-target="top">01</a>
+  <a href="#services" data-target="services">02</a>
+  <a href="#plans" data-target="plans">03</a>
+  <a href="#process" data-target="process">04</a>
+  <a href="#order-form" data-target="order-form">05</a>
+  <a href="#faq" data-target="faq">06</a>
+  <a class="rail-next" href="#services" aria-label="Наступний розділ"><span aria-hidden="true"></span></a>
+</nav>
+
+<main>
+  <section class="wrap hero" id="top" data-index="/01">
+    <div class="hero-text">
+      <div class="eyebrow">VIBEBOX · ORDER STUDIO</div>
+      <h1>Створи стиль, <span class="gradient">який запам’ятають.</span></h1>
+      <p class="lead">Збери замовлення на дизайн для свого бренду. Обери потрібний формат, тариф і залиш заявку — ми допоможемо перетворити ідею на цілісний візуальний образ.</p>
+      <a class="btn" href="#order-form">Розрахувати замовлення <span aria-hidden="true">↗</span></a>
+      <div class="pills"><span class="pill">Айдентика</span><span class="pill">Соцмережі</span><span class="pill">Рекламні макети</span></div>
+    </div>
+    <div class="hero-card">
+      <div class="orb">
+        <i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i>
+        <strong>VB.</strong>
+      </div>
+      <p class="muted">Візуальна система бренду — від першого враження до впізнаваного стилю.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" id="services" data-index="/02">
+    <div class="section-head">
+      <div class="eyebrow">ЩО ОТРИМАЄ БРЕНД</div>
+      <h2>Дизайн, який працює <span class="gradient">як система.</span></h2>
+      <p class="muted">Замість випадкових картинок — узгоджені кольори, шрифти та графіка в одному стилі.</p>
+    </div>
+    <div class="grid">
+      <article class="feature"><div class="icon">✳</div><h3>Впізнаваність</h3><p class="muted">Логотип і візуальні елементи допомагають бренду вирізнятися серед конкурентів.</p></article>
+      <article class="feature"><div class="icon">◈</div><h3>Єдиний стиль</h3><p class="muted">Кольори, типографіка й макети узгоджені між собою та підтримують характер бізнесу.</p></article>
+      <article class="feature"><div class="icon">↗</div><h3>Готові матеріали</h3><p class="muted">Отримуєте файли, які можна використовувати на сайті, у соцмережах і рекламі.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="plans" data-index="/03">
+    <div class="section-head">
+      <div class="eyebrow">ПРОЗОРІ УМОВИ</div>
+      <h2>Обери свій <span class="gradient">пакет.</span></h2>
+      <p class="muted">Навчальні тарифи VIBEBOX для демонстрації конфігуратора. Фінальний склад робіт узгоджується з клієнтом.</p>
+    </div>
+    <div class="plans">
+      <article class="price-card">
+        <span class="tag">Для старту</span>
+        <h3>START</h3>
+        <div class="price">2 900 <small>грн</small></div>
+        <ul><li>Логотип у базовому виконанні</li><li>Палітра з 3–5 кольорів</li><li>Підбір 1–2 шрифтів</li><li>2 макети для соцмереж</li><li>1 коло правок</li><li>Термін: до 5 робочих днів</li></ul>
+        <button class="btn choose" type="button" data-plan="START">Обрати START</button>
+      </article>
+      <article class="price-card popular">
+        <span class="tag">Комплексне оформлення</span>
+        <h3>PRO</h3>
+        <div class="price">5 900 <small>грн</small></div>
+        <ul><li>Логотип і базова айдентика</li><li>Палітра та типографічна система</li><li>6 макетів для соцмереж</li><li>2 рекламні банери</li><li>Короткий брендгайд PDF</li><li>2 кола правок · до 8 робочих днів</li></ul>
+        <button class="btn choose" type="button" data-plan="PRO">Обрати PRO</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap section" id="process" data-index="/04">
+    <div class="section-head">
+      <div class="eyebrow">ПРОСТИЙ ПРОЦЕС</div>
+      <h2>Від ідеї до <span class="gradient">готового дизайну.</span></h2>
+    </div>
+    <div class="steps">
+      <div class="step"><b>01 / ЗАПИТ</b><h3>Розкажи про бренд</h3><p class="muted">Вкажи сферу бізнесу та свою задачу.</p></div>
+      <div class="step"><b>02 / ВИБІР</b><h3>Обери пакет</h3><p class="muted">Порівняй склад робіт і строки.</p></div>
+      <div class="step"><b>03 / ЗАЯВКА</b><h3>Надішли дані</h3><p class="muted">Залиш контакт для зворотного зв’язку.</p></div>
+      <div class="step"><b>04 / УЗГОДЖЕННЯ</b><h3>Обговоримо деталі</h3><p class="muted">Уточнимо задачу та наступні кроки.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="order-form" data-index="/05">
+    <div class="section-head">
+      <div class="eyebrow">ПОЧИНАЄМО?</div>
+      <h2>Збери своє <span class="gradient">замовлення.</span></h2>
+      <p class="muted">Заповни форму — це демонстраційний режим навчального проєкту.</p>
+    </div>
+    <div class="form-layout">
+      <aside class="panel">
+        <h3>Що буде далі?</h3>
+        <p class="muted">Після отримання реальної заявки студія має зв’язатися з клієнтом, уточнити матеріали, дедлайн і фінальну вартість.</p>
+        <p><strong>VIBEBOX</strong><br><span class="muted">Цифрова студія атмосфери бренду</span></p>
+        <span class="pill">Київська область</span><span class="pill">Онлайн-формат</span>
+      </aside>
+      <div class="formbox">
+        <form id="order" novalidate>
+          <div class="formgrid">
+            <label>Ваше ім’я<input name="name" autocomplete="name" required minlength="2" placeholder="Як до вас звертатися?"></label>
+            <label>Email<input name="email" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+          </div>
+          <div class="formgrid">
+            <label>Послуга<select name="service" required><option value="">Оберіть послугу</option><option>Логотип та айдентика</option><option>Дизайн соцмереж</option><option>Рекламні банери</option><option>Брендбук</option><option>Комплексне оформлення</option></select></label>
+            <label>Тариф<select name="plan" id="plan" required><option value="">Оберіть тариф</option><option value="START">START — 2 900 грн</option><option value="PRO">PRO — 5 900 грн</option><option value="Індивідуальний">Індивідуальний</option></select></label>
+          </div>
+          <label>Коротко про ваш проєкт<textarea name="brief" required minlength="10" placeholder="Наприклад: кав’ярня, потрібен сучасний логотип і стиль для Instagram..."></textarea></label>
+          <label class="notice check"><input type="checkbox" name="consent" required>Погоджуюся на використання цих тестових даних для демонстрації форми.</label>
+          <button class="btn" type="submit">Перевірити заявку</button>
+          <output id="result" role="status" aria-live="polite"></output>
+          <p class="notice">Навчальний режим: дані не надсилаються на сервер і не передаються менеджеру. Для реального приймання заявок потрібно підключити серверний сервіс і перевірити доставку.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="faq" data-index="/06">
+    <div class="section-head">
+      <div class="eyebrow">FAQ</div>
+      <h2>Часті <span class="gradient">запитання.</span></h2>
+    </div>
+    <div class="faq"><details><summary>Що потрібно підготувати перед початком?</summary><p>Бажано підготувати назву бренду, короткий опис бізнесу, приклади стилів, які подобаються, та наявні матеріали.</p></details></div>
+    <div class="faq"><details><summary>Чи можна замовити лише одну послугу?</summary><p>Так. Можна обрати окремий напрям, наприклад логотип або макети для соцмереж. Склад і ціну узгоджуємо окремо.</p></details></div>
+    <div class="faq"><details><summary>Чи входять правки у вартість?</summary><p>Так, кількість кіл правок залежить від тарифу. Додаткові зміни після погоджених етапів оцінюються окремо.</p></details></div>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap">© 2026 VIBEBOX · Навчальний проєкт. <a href="index.html">Повернутися на головну</a></div></footer>
+
+<script src="js/script.js" defer></script>
+</body>
+</html>
